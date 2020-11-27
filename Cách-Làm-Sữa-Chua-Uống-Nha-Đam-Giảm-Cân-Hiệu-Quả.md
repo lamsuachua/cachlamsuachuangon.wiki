@@ -58,6 +58,8 @@ Cách làm sữa chua uống nha đam không hề phức tạp. Với những ng
 * Bước 11: Đổ hỗn hợp vào các hũ thuỷ tinh cho đều nhau. Xếp các hộp này vào một nồi, đổ nước ngập khoảng ⅓ hũ. Để nồi vào lò vi sóng đã được bật 70 độ C trước 5 phút rồi ủ sữa chua trong 7 tiếng.
 * Bước 12: Lấy sữa chua đã ủ ra rồi cho vào tủ lạnh khoảng 1 tiếng. Như vậy, bạn đã có thể thưởng thức những hũ sữa chua uống nha đam ngon, ngọt, mát, tốt cho sức khỏe và giảm cân vô cùng hiệu quả.
 
+>>> Để học thêm nhiều cách làm sữa chua ngon với công thức độc đáo, vui lòng xem thêm bài viết: [https://www.quora.com/Cách-Làm-Sữa-Chua-Dẻo-Tại-Nhà-Bằng-Sữa-Ông-Thọ](https://www.quora.com/Cách-Làm-Sữa-Chua-Dẻo-Tại-Nhà-Bằng-Sữa-Ông-Thọ)
+
 ## Cách Giảm Cân Bằng Sữa Chua Uống Nha Đam
 
 Theo nghiên cứu của các chuyên gia y tế, để có thể giảm cân hiệu quả với sữa chua uống nha đam, bạn cần phải chú ý những điều sau đây:
